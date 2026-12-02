@@ -417,7 +417,7 @@ if (widget.visit != null) {
 
 
 Widget _visitDoneBy() {
-  final list = ["Kartik", "Ronak Modi"];
+  final list = ["Amit Sharma", "Ronak Modi"];
 
   final safeValue = (visitDoneBy != null && list.contains(visitDoneBy))
       ? visitDoneBy
